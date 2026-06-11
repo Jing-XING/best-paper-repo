@@ -1,0 +1,35 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python/runtime cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary working files
+tmp/
+*.tmp
+*.bak
+*.part
+*.partial.pdf
+*.crdownload
+
+# Raw/source snapshots and local cloned repositories.
+best_papers_*/manual_sources/
+best_papers_*/sources/
+best_papers_*/imports/
+best_papers_*/code_repos/
+venues/source_files/
+
+# Logs generated during local runs
+*.log
+
+# Keep collected data, PDFs, CSV/XLSX, and scripts tracked by default.

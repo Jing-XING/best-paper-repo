@@ -1,0 +1,100 @@
+﻿简称,全称,CCF等级,领域,链接,接受率备注
+SoCC,ACM Symposium on Cloud Computing,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/cloud/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SPAA,ACM Symposium on Parallelism in Algorithms and Architectures,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/spaa/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PODC,ACM Symposium on Principles of Distributed Computing,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/podc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+FPGA,ACM/SIGDA International Symposium on Field-Programmable Gate Arrays,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/fpga/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CGO,The International Symposium on Code Generation and Optimization,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/cgo/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+DATE,"Design, Automation & Test in Europe",B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/date/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+HOT CHIPS,Hot Chips: A Symposium on High Performance Chips,B,计算机体系结构/并行与分布计算/存储系统,https://dblp.org/db/conf/hotchips/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CLUSTER,IEEE International Conference on Cluster Computing,B,计算机体系结构/并行与分布计算/存储系统,https://dblp.uni-trier.de/db/conf/cluster/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICCD,International Conference on Computer Design,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/iccd/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICDCS,IEEE International Conference on Distributed Computing Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/icdcs/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+HiPEAC,International Conference on High Performance and Embedded Architectures and Compilers,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/hipeac/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PACT,International Conference on Parallel Architectures and Compilation Techniques,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/IEEEpact/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICPP,International Conference on Parallel Processing,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/icpp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+VEE,International Conference on Virtual Execution Environments,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/vee/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+Performance,"International Symposium on Computer Performance, Modeling, Measurements and Evaluation",B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/performance/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ITC,International Test Conference,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/itc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+LISA,Large Installation System Administration Conference,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/lisa/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+MSST,Mass Storage Systems and Technologies,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/mss/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+Euro-Par,European Conference on Parallel and Distributed Computing,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/europar/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ISCAS,IEEE International Symposium on Circuits and Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/conf/iscas/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CoNEXT,ACM International Conference on emerging Networking EXperiments and Technologies,B,计算机网络,http://dblp.uni-trier.de/db/conf/conext/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SECON,"IEEE International Conference on Sensing, Communication, and Networking",B,计算机网络,http://dblp.uni-trier.de/db/conf/secon/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+IPSN,International Conference on Information Processing in Sensor Networks,B,计算机网络,http://dblp.uni-trier.de/db/conf/ipsn/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICNP,IEEE International Conference on Network Protocols,B,计算机网络,http://dblp.uni-trier.de/db/conf/icnp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+MobiHoc,"International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",B,计算机网络,http://dblp.uni-trier.de/db/conf/mobihoc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+NOSSDAV,International Workshop on Network and Operating System Support for Digital Audio and Video,B,计算机网络,http://dblp.uni-trier.de/db/conf/nossdav/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+IWQoS,IEEE/ACM International Workshop on Quality of Service,B,计算机网络,http://dblp.uni-trier.de/db/conf/iwqos/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+S&P,IEEE Symposium on Security and Privacy,A,网络与信息安全,http://dblp.uni-trier.de/db/conf/sp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ACSAC,Annual Computer Security Applications Conference,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/acsac/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ESORICS,European Symposium on Research in Computer Security,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/esorics/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CSFW,IEEE Computer Security Foundations Workshop,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/csfw/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SRDS,IEEE International Symposium on Reliable Distributed Systems,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/srds/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CHES,International Conference on Cryptographic Hardware and Embedded Systems,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/ches/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+DSN,International Conference on Dependable Systems and Networks,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/dsn/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+RAID,International Symposium on Recent Advances in Intrusion Detection,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/raid/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PKC,International Workshop on Practice and Theory in Public Key Cryptography,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/pkc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+TCC,Theory of Cryptography Conference,B,网络与信息安全,http://dblp.uni-trier.de/db/conf/tcc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ETAPS,European Joint Conferences on Theory and Practice of Software,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/etaps/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICPC,IEEE International Conference on Program Comprehension,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/iwpc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+RE,IEEE International Requirements Engineering Conference,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/re/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CAiSE,International Conference on Advanced Information Systems Engineering,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/caise/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+LCTES,"ACM SIGPLAN/SIGBED International Conference on Languages, Compilers andTools for Embedded Systems",B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/lctrts/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+MoDELS,ACM/IEEE International Conference on Model Driven Engineering Languages and Systems,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/models/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CP,International Conference on Principles and Practice of Constraint Programming,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/cp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICSOC,International Conference on Service Oriented Computing,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/icsoc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SANER,"IEEE International Conference on Software Analysis, Evolution,and Reengineering",B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/wcre/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICSME,International Conference on Software Maintenance and Evolution,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/icsm/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+VMCAI,"International Conference on Verification,Model Checking, and Abstract Interpretation",B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/vmcai/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICWS,IEEE International Conference on Web Services,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/icws/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+Middleware,International Middleware Conference,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/middleware/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SAS,International Static Analysis Symposium,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/sas/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ESEM,International Symposium on Empirical Software Engineering and Measurement,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/esem/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ISSRE,IEEE International Symposium on Software Reliability Engineering,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/issre/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+HotOS,USENIX Workshop on Hot Topics in Operating Systems,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/conf/hotos/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CC,International Conference on Compiler Construction,B,软件工程/系统软件/程序设计语言,https://dblp.uni-trier.de/db/conf/cc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+DASFAA,International Conference on Database Systems for Advanced Applications,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/dasfaa/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ECML-PKDD,European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/ecml/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ISWC,IEEE International Semantic Web Conference,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/semweb/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICDT,International Conference on Database Theory,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/icdt/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+EDBT,International Conference on Extending DatabaseTechnology,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/edbt/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CIDR,Conference on Innovative DataSystems Research,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/cidr/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+RecSys,ACM Conference on Recommender Systems,B,数据库/数据挖掘/内容检索,https://dblp.org/db/conf/recsys/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+WISE,Web Information Systems Engineering Conference,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/conf/wise/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SoCG,International Symposium on Computational Geometry,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/compgeom/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ESA,European Symposium on Algorithms,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/esa/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CADE,Conference on Automated Deduction,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/cade/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CONCUR,International Conference on Concurrency Theory,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/concur/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+HSCC,International Conference on Hybrid Systems: Computation and Control,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/hybrid/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SAT,International Conference on Theory and Applications of Satisfiability Testing,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/sat/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+COCOON,International Computing and Combinatorics Conference,B,计算机科学理论,https://dblp.org/db/conf/cocoon/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+FMCAD,Formal Methods in Computer-Aided Design,B,计算机科学理论,http://dblp.uni-trier.de/db/conf/fmcad/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+IEEE VIS,IEEE Visualization Conference,A,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/visualization/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+I3D,ACM SIGGRAPH Symposium onInteractive 3D Graphics and Games,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/si3d/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SCA,ACM SIGGRAPH/Eurographics Symposium on Computer Animation,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/sca/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+DCC,Data Compression Conference,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/dcc/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SGP,Eurographics Symposium on Geometry Processing,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/sgp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+EGSR,Eurographics Symposium on Rendering,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/rt/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICASSP,"IEEE International Conference on Acoustics,Speech and Signal Processing",B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/icassp/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ISMAR,International Symposium on Mixed and Augmented Reality,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/ismar/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PG,Pacific Conference on Computer Graphics and Applications,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/pg/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+SPM,Symposium on Solid and Physical Modeling,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/sma/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+INTERSPEECH,Conference of the International Speech Communication Association,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/conf/interspeech/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ECAI,European Conference on Artificial Intelligence,B,人工智能,http://dblp.uni-trier.de/db/conf/ecai/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICAPS,International Conference on Automated Planning and Scheduling,B,人工智能,https://dblp.uni-trier.de/db/conf/icaps/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ICCBR,International Conference on Case-Based Reasoning,B,人工智能,http://dblp.uni-trier.de/db/conf/iccbr/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+COLING,International Conference on Computational Linguistics,B,人工智能,http://dblp.uni-trier.de/db/conf/coling/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+KR,International Conference on Principles of Knowledge Representation and Reasoning,B,人工智能,http://dblp.uni-trier.de/db/conf/kr/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+AAMAS,International Joint Conference on Autonomous Agents and Multi-agent Systems,B,人工智能,https://dblp.uni-trier.de/db/conf/ifaamas/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PPSN,Parallel Problem Solving from Nature,B,人工智能,http://dblp.uni-trier.de/db/conf/ppsn/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+GROUP,ACM International Conference on Supporting Group Work,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/group/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+IUI,ACM International Conference on Intelligent User Interfaces,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/iui/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ISS,ACM International Conference on Interactive Surfaces and Spaces,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/tabletop/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+ECSCW,European Conference on Computer Supported Cooperative Work,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/ecscw/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+PERCOM,IEEE International Conference on Pervasive Computing and Communications,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/percom/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+MobileHCI,ACM International Conference on Mobile Human-Computer Interaction,B,人机交互与普适计算,http://dblp.uni-trier.de/db/conf/mhci/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+CogSci,Annual Meeting of the Cognitive Science Society,B,交叉/综合/新兴,https://dblp.uni-trier.de/db/conf/cogsci,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+BIBM,IEEE International Conference on Bioinformatics and Biomedicine,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/conf/bibm/,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+MICCAI,International Conference on Medical Image Computing and Computer-Assisted Intervention,B,交叉/综合/新兴,https://dblp.org/db/conf/miccai/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言
+WINE,Conference on Web and Internet Economics,B,交叉/综合/新兴,https://dblp.org/db/conf/wine/index.html,未匹配到公开聚合数据，投稿前需逐会查官网/PC report/proceedings 前言

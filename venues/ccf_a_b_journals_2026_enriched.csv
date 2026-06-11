@@ -1,0 +1,151 @@
+﻿CCF简称,期刊名称,CCF国际期刊等级,CCF领域,是否中科院二区以上,中科院分区2025,JCR分区2025,影响因子JIF2025,JCR学科分类,出版社,CCF/DBLP链接
+TOCS,ACM Transactions on Computer Systems,A,计算机体系结构/并行与分布计算/存储系统,否,4.0,Q2,1.8,"COMPUTER SCIENCE, THEORY & METHODS|Q2|57/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tocs/
+TOS,ACM Transactions on Storage,A,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,2.6,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|64/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tos/
+TCAD,IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,A,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,2.9,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q2|154/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tcad/
+TC,IEEE Transactions on Computers,A,计算机体系结构/并行与分布计算/存储系统,是,2.0,Q2,3.8,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q2|118/352",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tc/index.html
+TPDS,IEEE Transactions on Parallel and Distributed Systems,A,计算机体系结构/并行与分布计算/存储系统,是,2.0,Q1,6.0,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|53/352",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tpds/
+TACO,ACM Transactions on Architecture and Code Optimization,A,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,1.8,"COMPUTER SCIENCE, THEORY & METHODS|Q2|71/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/taco/
+TAAS,ACM Transactions on Autonomous and Adaptive Systems,B,计算机体系结构/并行与分布计算/存储系统,否,4.0,Q2,2.1,"COMPUTER SCIENCE, THEORY & METHODS|Q2|56/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/taas/
+TODAES,ACM Transactions on Design Automation of Electronic Systems,B,计算机体系结构/并行与分布计算/存储系统,否,4.0,Q3,2.0,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|59/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/todaes/
+TECS,ACM Transactions on Embedded Computing Systems,B,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,2.6,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|41/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tecs/
+TRETS,ACM Transactions on Reconfigurable Technology and Systems,B,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,2.8,"COMPUTER SCIENCE, HARDWARE & ARCHITECTURE|Q2|19/59",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/trets/
+TVLSI,IEEE Transactions on Very Large Scale Integration (VLSI) Systems,B,计算机体系结构/并行与分布计算/存储系统,是,2.0,Q2,3.1,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q2|151/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tvlsi/
+JPDC,Journal of Parallel and Distributed Computing,B,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q1,4.0,"COMPUTER SCIENCE, THEORY & METHODS|Q1|35/143",ACADEMIC PRESS INC ELSEVIER SCIENCE,http://dblp.uni-trier.de/db/journals/jpdc/
+JSA,Journal of Systems Architecture: Embedded Software Design,B,计算机体系结构/并行与分布计算/存储系统,待核验,,,,,,http://dblp.uni-trier.de/db/journals/jsa/
+,Parallel Computing,B,计算机体系结构/并行与分布计算/存储系统,否,3.0,Q2,2.1,"COMPUTER SCIENCE, THEORY & METHODS|Q2|57/143",ELSEVIER,https://dblp.org/db/journals/pc/index.html
+,Performance Evaluation: An International Journal,B,计算机体系结构/并行与分布计算/存储系统,待核验,,,,,,https://dblp.org/db/journals/pe/index.html
+TCC,IEEE Transactions on Cloud Computing,B,计算机体系结构/并行与分布计算/存储系统,是,2.0,Q1,5.0,"COMPUTER SCIENCE, THEORY & METHODS|Q1|17/143",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,https://dblp.uni-trier.de/db/journals/tcc/
+JSAC,IEEE Journal on Selected Areas in Communications,A,计算机网络,是,1.0,Q1,17.2,TELECOMMUNICATIONS|Q1|2/119,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/jsac/
+TMC,IEEE Transactions on Mobile Computing,A,计算机网络,是,1.0,Q1,9.2,TELECOMMUNICATIONS|Q1|9/119,IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tmc/
+TON,IEEE Transactions on Networking,A,计算机网络,待核验,,,,,,http://dblp.uni-trier.de/db/journals/ton/
+TOIT,ACM Transactions on Internet Technology,B,计算机网络,否,3.0,Q1,4.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|24/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/toit/
+TOMM,"ACM Transactions on Multimedia Computing, Communications and Applications",B,计算机网络,否,3.0,Q1,6.0,"COMPUTER SCIENCE, THEORY & METHODS|Q1|18/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tomccap/
+TOSN,ACM Transactions on Sensor Networks,B,计算机网络,否,4.0,Q1,4.7,TELECOMMUNICATIONS|Q2|38/119,ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tosn/
+CN,Computer Networks,B,计算机网络,否,3.0,Q1,4.6,TELECOMMUNICATIONS|Q1|29/119,ELSEVIER,http://dblp.uni-trier.de/db/journals/cn/
+TCOM,IEEE Transactions on Communications,B,计算机网络,是,2.0,Q1,8.3,TELECOMMUNICATIONS|Q1|12/119,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tcom/
+TWC,IEEE Transactions on Wireless Communications,B,计算机网络,是,1.0,Q1,10.7,TELECOMMUNICATIONS|Q1|5/119,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/twc/
+TDSC,IEEE Transactions on Dependable and Secure Computing,A,网络与信息安全,是,2.0,Q1,7.5,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|7/131",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tdsc/
+TIFS,IEEE Transactions on Information Forensics and Security,A,网络与信息安全,是,1.0,Q1,8.0,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|42/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tifs/
+,Journal of Cryptology,A,网络与信息安全,否,3.0,Q1,2.2,"MATHEMATICS, APPLIED|Q1|41/331",SPRINGER,http://dblp.uni-trier.de/db/journals/joc/
+TOPS,ACM Transactions on Privacy and Security,B,网络与信息安全,否,3.0,Q2,2.8,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|95/249",ASSOC COMPUTING MACHINERY,https://dblp.org/db/journals/tissec/index.html
+,Computers & Security,B,网络与信息安全,是,2.0,Q1,5.4,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q1|46/249",ELSEVIER ADVANCED TECHNOLOGY,http://dblp.uni-trier.de/db/journals/compsec/
+,"Designs, Codes and Cryptography",B,网络与信息安全,否,3.0,Q2,1.2,"MATHEMATICS, APPLIED|Q2|102/331",SPRINGER,http://dblp.uni-trier.de/db/journals/dcc/
+JCS,Journal of Computer Security,B,网络与信息安全,否,4.0,Q3,1.3,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q4|203/249",IOS PRESS,http://dblp.uni-trier.de/db/journals/jcs/
+Cybersecurity,Cybersecurity,B,网络与信息安全,否,3.0,Q1,3.7,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|24/131",SPRINGERNATURE,https://dblp.uni-trier.de/db/journals/cybersec/index.html
+TOPLAS,ACM Transactions on Programming Languages and Systems,A,软件工程/系统软件/程序设计语言,是,2.0,Q3,1.6,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|82/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/toplas/
+TOSEM,ACM Transactions on Software Engineering and Methodology,A,软件工程/系统软件/程序设计语言,是,1.0,Q1,6.2,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|8/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tosem/
+TSE,IEEE Transactions on Software Engineering,A,软件工程/系统软件/程序设计语言,是,1.0,Q1,5.6,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|40/352",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tse/
+TSC,IEEE Transactions on Services Computing,A,软件工程/系统软件/程序设计语言,是,2.0,Q1,5.8,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|10/131",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tsc/
+ASE,Automated Software Engineering,B,软件工程/系统软件/程序设计语言,否,4.0,Q2,3.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|68/131",SPRINGER,http://dblp.uni-trier.de/db/journals/ase/
+ESE,Empirical Software Engineering,B,软件工程/系统软件/程序设计语言,是,2.0,Q1,3.6,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|32/131",SPRINGER,http://dblp.uni-trier.de/db/journals/ese/
+IETS,IET Software,B,软件工程/系统软件/程序设计语言,否,4.0,Q3,1.3,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|82/131",WILEY,https://dblp.uni-trier.de/db/journals/iet-sen
+IST,Information and Software Technology,B,软件工程/系统软件/程序设计语言,是,2.0,Q1,4.3,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|26/131",ELSEVIER,http://dblp.uni-trier.de/db/journals/infsof/index.html
+JFP,Journal of Functional Programming,B,软件工程/系统软件/程序设计语言,否,3.0,Q4,0.6,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q4|101/131",CAMBRIDGE UNIV PRESS,http://dblp.uni-trier.de/db/journals/jfp/
+,Journal of Software: Evolution and Process,B,软件工程/系统软件/程序设计语言,否,4.0,Q3,1.8,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|73/131",WILEY,http://dblp.uni-trier.de/db/journals/smr/
+JSS,Journal of Systems and Software,B,软件工程/系统软件/程序设计语言,是,2.0,Q1,4.1,"COMPUTER SCIENCE, THEORY & METHODS|Q1|25/143",ELSEVIER SCIENCE INC,http://dblp.uni-trier.de/db/journals/jss/
+RE,Requirements Engineering,B,软件工程/系统软件/程序设计语言,否,3.0,Q2,3.3,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|64/131",SPRINGER,http://dblp.uni-trier.de/db/journals/re/
+SCP,Science of Computer Programming,B,软件工程/系统软件/程序设计语言,否,4.0,Q3,1.4,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|82/131",ELSEVIER,http://dblp.uni-trier.de/db/journals/scp/
+SoSyM,Software and Systems Modeling,B,软件工程/系统软件/程序设计语言,否,3.0,Q2,3.2,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|68/131",SPRINGER HEIDELBERG,http://dblp.uni-trier.de/db/journals/sosym/
+STVR,"Software Testing, Verification and Reliability",B,软件工程/系统软件/程序设计语言,否,4.0,Q4,1.2,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|82/131",WILEY,http://dblp.uni-trier.de/db/journals/stvr/index.html
+SPE,Software: Practice and Experience,B,软件工程/系统软件/程序设计语言,否,4.0,Q2,2.7,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|49/131",WILEY,http://dblp.uni-trier.de/db/journals/spe/
+TODS,ACM Transactions on Database Systems,A,数据库/数据挖掘/内容检索,是,2.0,Q3,1.7,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|59/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tods/
+TOIS,ACM Transactions on Information Systems,A,数据库/数据挖掘/内容检索,是,2.0,Q1,9.1,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q1|37/249",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tois/
+TKDE,IEEE Transactions on Knowledge and Data Engineering,A,数据库/数据挖掘/内容检索,是,1.0,Q1,10.4,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|13/352",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tkde/
+VLDBJ,The VLDB Journal,A,数据库/数据挖掘/内容检索,待核验,,,,,,http://dblp.uni-trier.de/db/journals/vldb/
+TKDD,ACM Transactions on Knowledge Discovery from Data,B,数据库/数据挖掘/内容检索,否,3.0,Q1,4.8,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|21/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tkdd/
+TWEB,ACM Transactions on the Web,B,数据库/数据挖掘/内容检索,否,4.0,Q1,4.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|49/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tweb/
+AEI,Advanced Engineering Informatics,B,数据库/数据挖掘/内容检索,是,1.0,Q1,9.9,"ENGINEERING, MULTIDISCIPLINARY|Q1|4/179",ELSEVIER SCI LTD,http://dblp.uni-trier.de/db/journals/aei/
+DKE,Data & Knowledge Engineering,B,数据库/数据挖掘/内容检索,否,3.0,Q3,2.6,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|110/249",ELSEVIER,http://dblp.uni-trier.de/db/journals/dke/
+DMKD,Data Mining and Knowledge Discovery,B,数据库/数据挖掘/内容检索,否,3.0,Q2,4.3,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|105/249",SPRINGER,http://dblp.uni-trier.de/db/journals/datamine/
+EJIS,European Journal of Information Systems,B,数据库/数据挖掘/内容检索,是,2.0,Q1,8.6,MANAGEMENT|Q1|39/401,TAYLOR & FRANCIS LTD,http://dblp.uni-trier.de/db/journals/ejis/
+,GeoInformatica,B,数据库/数据挖掘/内容检索,否,3.0,Q2,2.6,"GEOGRAPHY, PHYSICAL|Q2|31/65",SPRINGER,http://dblp.uni-trier.de/db/journals/geoinformatica/
+IPM,Information Processing and Management,B,数据库/数据挖掘/内容检索,是,1.0,Q1,6.9,INFORMATION SCIENCE & LIBRARY SCIENCE|Q1|7/160,ELSEVIER SCI LTD,http://dblp.uni-trier.de/db/journals/ipm/
+,Information Sciences,B,数据库/数据挖掘/内容检索,是,2.0,Q1,6.8,"COMPUTER SCIENCE, INFORMATION SYSTEMS|N/A|N/A",ELSEVIER SCIENCE INC,http://dblp.uni-trier.de/db/journals/isci/
+IS,Information Systems,B,数据库/数据挖掘/内容检索,否,3.0,Q2,3.4,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|95/249",PERGAMON-ELSEVIER SCIENCE LTD,http://dblp.uni-trier.de/db/journals/is/
+JASIST,Journal of the Association for Information Science and Technology,B,数据库/数据挖掘/内容检索,否,3.0,Q1,4.3,INFORMATION SCIENCE & LIBRARY SCIENCE|Q1|40/160,WILEY,http://dblp.uni-trier.de/db/journals/jasis/
+JWS,Journal of Web Semantics,B,数据库/数据挖掘/内容检索,否,3.0,Q2,3.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|64/131",ELSEVIER,http://dblp.uni-trier.de/db/journals/ws/
+KAIS,Knowledge and Information Systems,B,数据库/数据挖掘/内容检索,否,4.0,Q2,3.1,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|119/249",SPRINGER LONDON LTD,http://dblp.uni-trier.de/db/journals/kais/
+DSE,Data Science and Engineering,B,数据库/数据挖掘/内容检索,是,1.0,Q1,4.6,"COMPUTER SCIENCE, THEORY & METHODS|Q1|19/143",SPRINGERNATURE,https://dblp.org/db/journals/dase/index.html
+TIT,IEEE Transactions on Information Theory,A,计算机科学理论,否,3.0,Q1,2.9,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q3|183/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tit/
+IANDC,Information and Computation,A,计算机科学理论,否,4.0,Q3,1.0,"MATHEMATICS, APPLIED|Q3|218/331",ACADEMIC PRESS INC ELSEVIER SCIENCE,http://dblp.uni-trier.de/db/journals/iandc/
+SICOMP,SIAM Journal on Computing,A,计算机科学理论,否,3.0,Q2,1.6,"MATHEMATICS, APPLIED|Q2|140/331",SIAM PUBLICATIONS,http://dblp.uni-trier.de/db/journals/siamcomp/
+TALG,ACM Transactions on Algorithms,B,计算机科学理论,否,3.0,Q2,1.4,"MATHEMATICS, APPLIED|Q3|200/331",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/talg/
+TOCL,ACM Transactions on Computational Logic,B,计算机科学理论,否,4.0,Q1,0.9,LOGIC|Q1|4/25,ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tocl/
+TOMS,ACM Transactions on Mathematical Software,B,计算机科学理论,是,2.0,Q1,3.2,"MATHEMATICS, APPLIED|Q1|25/331",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/toms/
+Algorithmica,Algorithmica,B,计算机科学理论,否,4.0,,,,,http://dblp.uni-trier.de/db/journals/algorithmica/
+CC,Computational complexity,B,计算机科学理论,否,4.0,Q2,1.0,MATHEMATICS|Q2|217/489,SPRINGER BASEL AG,http://dblp.uni-trier.de/db/journals/cc/
+FAC,Formal Aspects of Computing,B,计算机科学理论,否,3.0,Q3,1.4,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|88/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/fac/
+FMSD,Formal Methods in System Design,B,计算机科学理论,否,4.0,,,,,http://dblp.uni-trier.de/db/journals/fmsd/
+INFORMS,INFORMS Journal on Computing,B,计算机科学理论,否,3.0,Q2,2.1,OPERATIONS RESEARCH & MANAGEMENT SCIENCE|Q2|42/106,INFORMS,http://dblp.uni-trier.de/db/journals/informs/
+JCSS,Journal of Computer and System Sciences,B,计算机科学理论,否,3.0,,,,,http://dblp.uni-trier.de/db/journals/jcss/
+JGO,Journal of Global Optimization,B,计算机科学理论,否,4.0,Q2,1.7,OPERATIONS RESEARCH & MANAGEMENT SCIENCE|Q4|83/106,SPRINGER,http://dblp.uni-trier.de/db/journals/jgo/
+JSC,Journal of Symbolic Computation,B,计算机科学理论,否,4.0,Q2,1.1,"MATHEMATICS, APPLIED|Q4|256/331",ACADEMIC PRESS LTD- ELSEVIER SCIENCE LTD,http://dblp.uni-trier.de/db/journals/jsc/
+MSCS,Mathematical Structures in Computer Science,B,计算机科学理论,否,4.0,,,,,http://dblp.uni-trier.de/db/journals/mscs/
+TCS,Theoretical Computer Science,B,计算机科学理论,否,4.0,Q3,1.0,"COMPUTER SCIENCE, THEORY & METHODS|Q3|93/143",ELSEVIER,http://dblp.uni-trier.de/db/journals/tcs/
+TOG,ACM Transactions on Graphics,A,计算机图形学与多媒体,是,1.0,Q1,9.5,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|5/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tog/
+TIP,IEEE Transactions on Image Processing,A,计算机图形学与多媒体,是,1.0,Q1,13.7,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|9/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tip/
+TVCG,IEEE Transactions on Visualization and Computer Graphics,A,计算机图形学与多媒体,是,2.0,Q1,6.5,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|14/131",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tvcg/
+TMM,IEEE Transactions on Multimedia,A,计算机图形学与多媒体,是,1.0,Q1,9.7,TELECOMMUNICATIONS|Q1|6/119,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tmm/
+TOMM,"ACM Transactions on Multimedia Computing,Communications and Applications",B,计算机图形学与多媒体,否,3.0,Q1,6.0,"COMPUTER SCIENCE, THEORY & METHODS|Q1|18/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tomccap/
+CAGD,Computer Aided Geometric Design,B,计算机图形学与多媒体,否,4.0,Q2,1.7,"MATHEMATICS, APPLIED|Q2|124/331",ELSEVIER,http://dblp.uni-trier.de/db/journals/cagd/
+CGF,Computer Graphics Forum,B,计算机图形学与多媒体,否,4.0,Q2,2.9,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|44/131",WILEY,http://dblp.uni-trier.de/db/journals/cgf/
+CAD,Computer-Aided Design,B,计算机图形学与多媒体,否,3.0,Q2,3.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q2|37/131",ELSEVIER SCI LTD,http://dblp.uni-trier.de/db/journals/cad/
+TCSVT,IEEE Transactions on Circuits and Systems for Video Technology,B,计算机图形学与多媒体,是,1.0,Q1,11.1,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|20/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tcsv/
+JASA,The Journal of the Acoustical Society of America,B,计算机图形学与多媒体,待核验,,,,,,http://scitation.aip.org/content/asa/journal/jasa
+SIIMS,SIAM Journal on Imaging Sciences,B,计算机图形学与多媒体,否,3.0,Q1,2.3,"MATHEMATICS, APPLIED|Q1|53/331",SIAM PUBLICATIONS,http://dblp.uni-trier.de/db/journals/siamis/
+SPECOM,Speech Communication,B,计算机图形学与多媒体,否,3.0,Q1,3.0,"COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS|Q3|91/169",ELSEVIER,http://dblp.uni-trier.de/db/journals/speech/
+CVMJ,Computational Visual Media,B,计算机图形学与多媒体,是,2.0,Q1,18.3,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q1|1/131",TSINGHUA UNIV PRESS,https://dblp.org/db/journals/cvm/index.html
+AI,Artificial Intelligence,A,人工智能,是,2.0,Q2,4.6,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q1|44/197",ELSEVIER,http://dblp.uni-trier.de/db/journals/ai/
+TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,A,人工智能,是,1.0,Q1,18.6,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|3/352",IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/pami/
+IJCV,International Journal of Computer Vision,A,人工智能,是,2.0,Q1,9.3,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q1|7/197",SPRINGER,http://dblp.uni-trier.de/db/journals/ijcv/
+JMLR,Journal of Machine Learning Research,A,人工智能,否,4.0,Q1,5.2,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q2|54/197",MICROTOME PUBL,http://dblp.uni-trier.de/db/journals/jmlr/
+TAP,ACM Transactions on Applied Perception,B,人工智能,否,3.0,Q3,2.1,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|71/131",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tap/
+AAMAS,Autonomous Agents and Multi-Agent Systems,B,人工智能,否,3.0,Q2,2.6,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q3|130/197",SPRINGER,http://dblp.uni-trier.de/db/journals/aamas/
+,Computational Linguistics,B,人工智能,是,2.0,Q1,5.3,LINGUISTICS|Q1|10/297,MIT PRESS,http://dblp.uni-trier.de/db/journals/coling/
+CVIU,Computer Vision and Image Understanding,B,人工智能,否,3.0,Q2,3.5,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|83/352",ACADEMIC PRESS INC ELSEVIER SCIENCE,http://dblp.uni-trier.de/db/journals/cviu/
+DKE,Data & Knowledge Engineering,B,人工智能,否,3.0,Q3,2.6,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q2|110/249",ELSEVIER,http://dblp.uni-trier.de/db/journals/dke/index.html
+,Evolutionary Computation,B,人工智能,否,3.0,Q2,3.4,"COMPUTER SCIENCE, THEORY & METHODS|Q1|22/143",MIT PRESS,http://dblp.uni-trier.de/db/journals/ec/
+TAC,IEEE Transactions on Affective Computing,B,人工智能,是,1.0,Q1,9.8,"COMPUTER SCIENCE, CYBERNETICS|Q1|1/32",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/taffco/
+TASLP,"IEEE Transactions on Audio, Speech and Language Processing",B,人工智能,待核验,,,,,,http://dblp.uni-trier.de/db/journals/taslp/
+,IEEE Transactions on Cybernetics,B,人工智能,是,1.0,Q1,10.5,"COMPUTER SCIENCE, CYBERNETICS|Q1|2/32",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tcyb/
+TEC,IEEE Transactions on Evolutionary Computation,B,人工智能,是,1.0,Q1,12.0,"COMPUTER SCIENCE, THEORY & METHODS|Q1|5/143",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tec/
+TFS,IEEE Transactions on Fuzzy Systems,B,人工智能,是,1.0,Q1,11.9,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|10/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tfs/
+TNNLS,IEEE Transactions on Neural Networks and learning systems,B,人工智能,是,1.0,Q1,8.9,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|11/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tnn/
+IJAR,International Journal of Approximate Reasoning,B,人工智能,否,3.0,Q2,3.0,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q2|84/197",ELSEVIER SCIENCE INC,http://dblp.uni-trier.de/db/journals/ijar/
+JAIR,Journal of Artificial Intelligence Research,B,人工智能,否,3.0,Q2,4.0,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q2|52/197",AI ACCESS FOUNDATION,http://dblp.uni-trier.de/db/journals/jair/index.html
+,Journal of Automated Reasoning,B,人工智能,否,3.0,,,,,http://dblp.uni-trier.de/db/journals/jar/
+JSLHR,"Journal of Speech, Language, and Hearing Research",B,人工智能,是,2.0,Q1,2.2,REHABILITATION|Q1|29/169,AMER SPEECH-LANGUAGE-HEARING ASSOC,http://jslhr.pubs.asha.org/
+,Machine Learning,B,人工智能,否,4.0,Q2,2.9,"COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE|Q2|54/197",SPRINGER,http://dblp.uni-trier.de/db/journals/ml/
+,Neural Computation,B,人工智能,否,4.0,Q3,2.1,NEUROSCIENCES|Q3|158/310,MIT PRESS,http://dblp.uni-trier.de/db/journals/neco/
+,Neural Networks,B,人工智能,是,2.0,Q1,6.3,NEUROSCIENCES|Q1|34/310,PERGAMON-ELSEVIER SCIENCE LTD,http://dblp.uni-trier.de/db/journals/nn/
+PR,Pattern Recognition,B,人工智能,是,1.0,Q1,7.6,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|25/352",ELSEVIER SCI LTD,http://dblp.uni-trier.de/db/conf/par/
+TACL,Transactions of the Association for Computational Linguistics,B,人工智能,是,2.0,Q1,6.9,LINGUISTICS|Q1|6/297,MIT PRESS,https://dblp.org/db/journals/tacl/index.html
+TOCHI,ACM Transactions on Computer-Human Interaction,A,人机交互与普适计算,是,1.0,Q1,6.6,"COMPUTER SCIENCE, INFORMATION SYSTEMS|Q1|46/249",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/tochi/
+IJHCS,International Journal of Human-Computer Studies,A,人机交互与普适计算,是,2.0,Q1,5.1,"PSYCHOLOGY, MULTIDISCIPLINARY|Q1|16/218",ACADEMIC PRESS LTD- ELSEVIER SCIENCE LTD,http://dblp.uni-trier.de/db/journals/ijmms/
+CSCW,Computer Supported Cooperative Work,B,人机交互与普适计算,待核验,,,,,,http://dblp.uni-trier.de/db/journals/cscw/
+HCI,Human-Computer Interaction,B,人机交互与普适计算,是,2.0,Q1,4.4,"COMPUTER SCIENCE, THEORY & METHODS|Q1|23/143",TAYLOR & FRANCIS INC,http://dblp.uni-trier.de/db/journals/hhci/
+,IEEE Transactions on Human-Machine Systems,B,人机交互与普适计算,是,2.0,Q2,4.4,"COMPUTER SCIENCE, CYBERNETICS|Q1|8/32",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/thms/
+IWC,Interacting with Computers,B,人机交互与普适计算,否,4.0,Q4,1.3,ERGONOMICS|Q4|20/24,OXFORD UNIV PRESS,http://dblp.uni-trier.de/db/journals/iwc/
+IJHCI,International Journal of Human-Computer Interaction,B,人机交互与普适计算,否,3.0,Q1,4.9,ERGONOMICS|Q1|5/24,TAYLOR & FRANCIS INC,http://dblp.uni-trier.de/db/journals/ijhci/
+UMUAI,User Modeling and User-Adapted Interaction,B,人机交互与普适计算,是,2.0,Q2,3.5,"COMPUTER SCIENCE, CYBERNETICS|Q2|10/32",SPRINGER,http://dblp.uni-trier.de/db/journals/umuai/
+TSMC,"IEEE Transactions on Systems, Man, and Cybernetics: Systems",B,人机交互与普适计算,待核验,,,,,,https://dblp.org/db/journals/tsmc/tsmc12.html
+CCF TPCI,CCF Transactions on Pervasive Computing and Interaction,B,人机交互与普适计算,否,4.0,Q3,2.0,"COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS|Q3|99/169",SPRINGERNATURE,https://dblp.uni-trier.de/db/journals/ccftpci/
+JACM,Journal of the ACM,A,交叉/综合/新兴,是,2.0,Q2,2.5,"COMPUTER SCIENCE, THEORY & METHODS|Q2|52/143",ASSOC COMPUTING MACHINERY,http://dblp.uni-trier.de/db/journals/jacm/
+Proc. IEEE,Proceedings of the IEEE,A,交叉/综合/新兴,是,1.0,Q1,25.9,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|2/352",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/pieee/
+SCIS,Science China Information Sciences,A,交叉/综合/新兴,是,1.0,Q1,7.6,"ENGINEERING, ELECTRICAL & ELECTRONIC|Q1|31/352",SCIENCE PRESS,http://dblp.uni-trier.de/db/journals/chinaf/
+Bioinformatics,Bioinformatics,A,交叉/综合/新兴,否,3.0,Q1,5.4,MATHEMATICAL & COMPUTATIONAL BIOLOGY|Q1|7/65,OXFORD UNIV PRESS,http://dblp.uni-trier.de/db/journals/bioinformatics/
+,Briefings in Bioinformatics,B,交叉/综合/新兴,是,2.0,Q1,7.7,MATHEMATICAL & COMPUTATIONAL BIOLOGY|Q1|4/65,OXFORD UNIV PRESS,http://dblp.uni-trier.de/db/journals/bib/
+Cognition,Cognition,B,交叉/综合/新兴,是,2.0,Q1,2.8,"PSYCHOLOGY, EXPERIMENTAL|Q1|23/99",ELSEVIER,http://www.journals.elsevier.com/cognition/
+TASAE,IEEE Transactions on Automation Science and Engineering,B,交叉/综合/新兴,是,2.0,Q1,6.4,AUTOMATION & CONTROL SYSTEMS|Q1|14/84,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tase/
+TGARS,IEEE Transactions on Geoscience and Remote Sensing,B,交叉/综合/新兴,是,1.0,Q1,8.6,REMOTE SENSING|Q1|8/62,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tgrs/
+TITS,IEEE Transactions on Intelligent Transportation Systems,B,交叉/综合/新兴,是,2.0,Q1,8.4,TRANSPORTATION SCIENCE & TECHNOLOGY|Q1|6/72,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tits/
+TMI,IEEE Transactions on Medical Imaging,B,交叉/综合/新兴,是,1.0,Q1,9.8,"RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING|Q1|7/204",IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/tmi/
+TR,IEEE Transactions on Robotics,B,交叉/综合/新兴,是,1.0,Q1,10.5,ROBOTICS|Q1|4/46,IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC,http://dblp.uni-trier.de/db/journals/trob/
+TCBB,IEEE/ACM Transactions on Computational Biology and Bioinformatics,B,交叉/综合/新兴,否,3.0,Q1,3.4,STATISTICS & PROBABILITY|Q1|11/168,IEEE COMPUTER SOC,http://dblp.uni-trier.de/db/journals/tcbb/
+JCST,Journal of Computer Science and Technology,B,交叉/综合/新兴,否,4.0,Q3,1.3,"COMPUTER SCIENCE, SOFTWARE ENGINEERING|Q3|98/131",SPRINGER SINGAPORE PTE LTD,http://dblp.uni-trier.de/db/journals/jcst/
+JAMIA,Journal of the American Medical Informatics Association,B,交叉/综合/新兴,是,2.0,Q1,4.6,MEDICAL INFORMATICS|Q1|10/44,OXFORD UNIV PRESS,http://dblp.uni-trier.de/db/journals/jamia/
+,PLOS Computational Biology,B,交叉/综合/新兴,是,2.0,Q1,3.6,MATHEMATICAL & COMPUTATIONAL BIOLOGY|Q1|11/65,PUBLIC LIBRARY SCIENCE,http://dblp.uni-trier.de/db/journals/ploscb/
+,The Computer Journal,B,交叉/综合/新兴,待核验,,,,,,http://dblp.uni-trier.de/db/journals/cj/
+WWW,The Web Conference,B,交叉/综合/新兴,待核验,,,,,,https://dblp.org/db/journals/www/index.html
+FCS,Frontiers of Computer Science,B,交叉/综合/新兴,是,2.0,Q1,4.6,"COMPUTER SCIENCE, THEORY & METHODS|Q1|35/143",HIGHER EDUCATION PRESS,http://dblp.uni-trier.de/db/journals/fcsc/
+BCRA,Blockchain: Research and Applications,B,交叉/综合/新兴,是,2.0,Q1,5.6,"COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS|Q1|19/169",ELSEVIER,https://dblp.uni-trier.de/search?q=BCRA

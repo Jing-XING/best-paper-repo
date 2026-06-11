@@ -1,0 +1,151 @@
+﻿简称,全称,CCF等级,领域,链接
+TOCS,ACM Transactions on Computer Systems,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tocs/
+TOS,ACM Transactions on Storage,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tos/
+TCAD,IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tcad/
+TC,IEEE Transactions on Computers,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tc/index.html
+TPDS,IEEE Transactions on Parallel and Distributed Systems,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tpds/
+TACO,ACM Transactions on Architecture and Code Optimization,A,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/taco/
+TAAS,ACM Transactions on Autonomous and Adaptive Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/taas/
+TODAES,ACM Transactions on Design Automation of Electronic Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/todaes/
+TECS,ACM Transactions on Embedded Computing Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tecs/
+TRETS,ACM Transactions on Reconfigurable Technology and Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/trets/
+TVLSI,IEEE Transactions on Very Large Scale Integration (VLSI) Systems,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/tvlsi/
+JPDC,Journal of Parallel and Distributed Computing,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/jpdc/
+JSA,Journal of Systems Architecture: Embedded Software Design,B,计算机体系结构/并行与分布计算/存储系统,http://dblp.uni-trier.de/db/journals/jsa/
+,Parallel Computing,B,计算机体系结构/并行与分布计算/存储系统,https://dblp.org/db/journals/pc/index.html
+,Performance Evaluation: An International Journal,B,计算机体系结构/并行与分布计算/存储系统,https://dblp.org/db/journals/pe/index.html
+TCC,IEEE Transactions on Cloud Computing,B,计算机体系结构/并行与分布计算/存储系统,https://dblp.uni-trier.de/db/journals/tcc/
+JSAC,IEEE Journal on Selected Areas in Communications,A,计算机网络,http://dblp.uni-trier.de/db/journals/jsac/
+TMC,IEEE Transactions on Mobile Computing,A,计算机网络,http://dblp.uni-trier.de/db/journals/tmc/
+TON,IEEE Transactions on Networking,A,计算机网络,http://dblp.uni-trier.de/db/journals/ton/
+TOIT,ACM Transactions on Internet Technology,B,计算机网络,http://dblp.uni-trier.de/db/journals/toit/
+TOMM,"ACM Transactions on Multimedia Computing, Communications and Applications",B,计算机网络,http://dblp.uni-trier.de/db/journals/tomccap/
+TOSN,ACM Transactions on Sensor Networks,B,计算机网络,http://dblp.uni-trier.de/db/journals/tosn/
+CN,Computer Networks,B,计算机网络,http://dblp.uni-trier.de/db/journals/cn/
+TCOM,IEEE Transactions on Communications,B,计算机网络,http://dblp.uni-trier.de/db/journals/tcom/
+TWC,IEEE Transactions on Wireless Communications,B,计算机网络,http://dblp.uni-trier.de/db/journals/twc/
+TDSC,IEEE Transactions on Dependable and Secure Computing,A,网络与信息安全,http://dblp.uni-trier.de/db/journals/tdsc/
+TIFS,IEEE Transactions on Information Forensics and Security,A,网络与信息安全,http://dblp.uni-trier.de/db/journals/tifs/
+,Journal of Cryptology,A,网络与信息安全,http://dblp.uni-trier.de/db/journals/joc/
+TOPS,ACM Transactions on Privacy and Security,B,网络与信息安全,https://dblp.org/db/journals/tissec/index.html
+,Computers & Security,B,网络与信息安全,http://dblp.uni-trier.de/db/journals/compsec/
+,"Designs, Codes and Cryptography",B,网络与信息安全,http://dblp.uni-trier.de/db/journals/dcc/
+JCS,Journal of Computer Security,B,网络与信息安全,http://dblp.uni-trier.de/db/journals/jcs/
+Cybersecurity,Cybersecurity,B,网络与信息安全,https://dblp.uni-trier.de/db/journals/cybersec/index.html
+TOPLAS,ACM Transactions on Programming Languages and Systems,A,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/toplas/
+TOSEM,ACM Transactions on Software Engineering and Methodology,A,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/tosem/
+TSE,IEEE Transactions on Software Engineering,A,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/tse/
+TSC,IEEE Transactions on Services Computing,A,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/tsc/
+ASE,Automated Software Engineering,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/ase/
+ESE,Empirical Software Engineering,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/ese/
+IETS,IET Software,B,软件工程/系统软件/程序设计语言,https://dblp.uni-trier.de/db/journals/iet-sen
+IST,Information and Software Technology,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/infsof/index.html
+JFP,Journal of Functional Programming,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/jfp/
+,Journal of Software: Evolution and Process,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/smr/
+JSS,Journal of Systems and Software,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/jss/
+RE,Requirements Engineering,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/re/
+SCP,Science of Computer Programming,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/scp/
+SoSyM,Software and Systems Modeling,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/sosym/
+STVR,"Software Testing, Verification and Reliability",B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/stvr/index.html
+SPE,Software: Practice and Experience,B,软件工程/系统软件/程序设计语言,http://dblp.uni-trier.de/db/journals/spe/
+TODS,ACM Transactions on Database Systems,A,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/tods/
+TOIS,ACM Transactions on Information Systems,A,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/tois/
+TKDE,IEEE Transactions on Knowledge and Data Engineering,A,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/tkde/
+VLDBJ,The VLDB Journal,A,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/vldb/
+TKDD,ACM Transactions on Knowledge Discovery from Data,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/tkdd/
+TWEB,ACM Transactions on the Web,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/tweb/
+AEI,Advanced Engineering Informatics,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/aei/
+DKE,Data & Knowledge Engineering,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/dke/
+DMKD,Data Mining and Knowledge Discovery,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/datamine/
+EJIS,European Journal of Information Systems,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/ejis/
+,GeoInformatica,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/geoinformatica/
+IPM,Information Processing and Management,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/ipm/
+,Information Sciences,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/isci/
+IS,Information Systems,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/is/
+JASIST,Journal of the Association for Information Science and Technology,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/jasis/
+JWS,Journal of Web Semantics,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/ws/
+KAIS,Knowledge and Information Systems,B,数据库/数据挖掘/内容检索,http://dblp.uni-trier.de/db/journals/kais/
+DSE,Data Science and Engineering,B,数据库/数据挖掘/内容检索,https://dblp.org/db/journals/dase/index.html
+TIT,IEEE Transactions on Information Theory,A,计算机科学理论,http://dblp.uni-trier.de/db/journals/tit/
+IANDC,Information and Computation,A,计算机科学理论,http://dblp.uni-trier.de/db/journals/iandc/
+SICOMP,SIAM Journal on Computing,A,计算机科学理论,http://dblp.uni-trier.de/db/journals/siamcomp/
+TALG,ACM Transactions on Algorithms,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/talg/
+TOCL,ACM Transactions on Computational Logic,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/tocl/
+TOMS,ACM Transactions on Mathematical Software,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/toms/
+Algorithmica,Algorithmica,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/algorithmica/
+CC,Computational complexity,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/cc/
+FAC,Formal Aspects of Computing,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/fac/
+FMSD,Formal Methods in System Design,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/fmsd/
+INFORMS,INFORMS Journal on Computing,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/informs/
+JCSS,Journal of Computer and System Sciences,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/jcss/
+JGO,Journal of Global Optimization,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/jgo/
+JSC,Journal of Symbolic Computation,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/jsc/
+MSCS,Mathematical Structures in Computer Science,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/mscs/
+TCS,Theoretical Computer Science,B,计算机科学理论,http://dblp.uni-trier.de/db/journals/tcs/
+TOG,ACM Transactions on Graphics,A,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tog/
+TIP,IEEE Transactions on Image Processing,A,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tip/
+TVCG,IEEE Transactions on Visualization and Computer Graphics,A,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tvcg/
+TMM,IEEE Transactions on Multimedia,A,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tmm/
+TOMM,"ACM Transactions on Multimedia Computing,Communications and Applications",B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tomccap/
+CAGD,Computer Aided Geometric Design,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/cagd/
+CGF,Computer Graphics Forum,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/cgf/
+CAD,Computer-Aided Design,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/cad/
+TCSVT,IEEE Transactions on Circuits and Systems for Video Technology,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/tcsv/
+JASA,The Journal of the Acoustical Society of America,B,计算机图形学与多媒体,http://scitation.aip.org/content/asa/journal/jasa
+SIIMS,SIAM Journal on Imaging Sciences,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/siamis/
+SPECOM,Speech Communication,B,计算机图形学与多媒体,http://dblp.uni-trier.de/db/journals/speech/
+CVMJ,Computational Visual Media,B,计算机图形学与多媒体,https://dblp.org/db/journals/cvm/index.html
+AI,Artificial Intelligence,A,人工智能,http://dblp.uni-trier.de/db/journals/ai/
+TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,A,人工智能,http://dblp.uni-trier.de/db/journals/pami/
+IJCV,International Journal of Computer Vision,A,人工智能,http://dblp.uni-trier.de/db/journals/ijcv/
+JMLR,Journal of Machine Learning Research,A,人工智能,http://dblp.uni-trier.de/db/journals/jmlr/
+TAP,ACM Transactions on Applied Perception,B,人工智能,http://dblp.uni-trier.de/db/journals/tap/
+AAMAS,Autonomous Agents and Multi-Agent Systems,B,人工智能,http://dblp.uni-trier.de/db/journals/aamas/
+,Computational Linguistics,B,人工智能,http://dblp.uni-trier.de/db/journals/coling/
+CVIU,Computer Vision and Image Understanding,B,人工智能,http://dblp.uni-trier.de/db/journals/cviu/
+DKE,Data & Knowledge Engineering,B,人工智能,http://dblp.uni-trier.de/db/journals/dke/index.html
+,Evolutionary Computation,B,人工智能,http://dblp.uni-trier.de/db/journals/ec/
+TAC,IEEE Transactions on Affective Computing,B,人工智能,http://dblp.uni-trier.de/db/journals/taffco/
+TASLP,"IEEE Transactions on Audio, Speech and Language Processing",B,人工智能,http://dblp.uni-trier.de/db/journals/taslp/
+,IEEE Transactions on Cybernetics,B,人工智能,http://dblp.uni-trier.de/db/journals/tcyb/
+TEC,IEEE Transactions on Evolutionary Computation,B,人工智能,http://dblp.uni-trier.de/db/journals/tec/
+TFS,IEEE Transactions on Fuzzy Systems,B,人工智能,http://dblp.uni-trier.de/db/journals/tfs/
+TNNLS,IEEE Transactions on Neural Networks and learning systems,B,人工智能,http://dblp.uni-trier.de/db/journals/tnn/
+IJAR,International Journal of Approximate Reasoning,B,人工智能,http://dblp.uni-trier.de/db/journals/ijar/
+JAIR,Journal of Artificial Intelligence Research,B,人工智能,http://dblp.uni-trier.de/db/journals/jair/index.html
+,Journal of Automated Reasoning,B,人工智能,http://dblp.uni-trier.de/db/journals/jar/
+JSLHR,"Journal of Speech, Language, and Hearing Research",B,人工智能,http://jslhr.pubs.asha.org/
+,Machine Learning,B,人工智能,http://dblp.uni-trier.de/db/journals/ml/
+,Neural Computation,B,人工智能,http://dblp.uni-trier.de/db/journals/neco/
+,Neural Networks,B,人工智能,http://dblp.uni-trier.de/db/journals/nn/
+PR,Pattern Recognition,B,人工智能,http://dblp.uni-trier.de/db/conf/par/
+TACL,Transactions of the Association for Computational Linguistics,B,人工智能,https://dblp.org/db/journals/tacl/index.html
+TOCHI,ACM Transactions on Computer-Human Interaction,A,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/tochi/
+IJHCS,International Journal of Human-Computer Studies,A,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/ijmms/
+CSCW,Computer Supported Cooperative Work,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/cscw/
+HCI,Human-Computer Interaction,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/hhci/
+,IEEE Transactions on Human-Machine Systems,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/thms/
+IWC,Interacting with Computers,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/iwc/
+IJHCI,International Journal of Human-Computer Interaction,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/ijhci/
+UMUAI,User Modeling and User-Adapted Interaction,B,人机交互与普适计算,http://dblp.uni-trier.de/db/journals/umuai/
+TSMC,"IEEE Transactions on Systems, Man, and Cybernetics: Systems",B,人机交互与普适计算,https://dblp.org/db/journals/tsmc/tsmc12.html
+CCF TPCI,CCF Transactions on Pervasive Computing and Interaction,B,人机交互与普适计算,https://dblp.uni-trier.de/db/journals/ccftpci/
+JACM,Journal of the ACM,A,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/jacm/
+Proc. IEEE,Proceedings of the IEEE,A,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/pieee/
+SCIS,Science China Information Sciences,A,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/chinaf/
+Bioinformatics,Bioinformatics,A,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/bioinformatics/
+,Briefings in Bioinformatics,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/bib/
+Cognition,Cognition,B,交叉/综合/新兴,http://www.journals.elsevier.com/cognition/
+TASAE,IEEE Transactions on Automation Science and Engineering,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/tase/
+TGARS,IEEE Transactions on Geoscience and Remote Sensing,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/tgrs/
+TITS,IEEE Transactions on Intelligent Transportation Systems,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/tits/
+TMI,IEEE Transactions on Medical Imaging,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/tmi/
+TR,IEEE Transactions on Robotics,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/trob/
+TCBB,IEEE/ACM Transactions on Computational Biology and Bioinformatics,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/tcbb/
+JCST,Journal of Computer Science and Technology,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/jcst/
+JAMIA,Journal of the American Medical Informatics Association,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/jamia/
+,PLOS Computational Biology,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/ploscb/
+,The Computer Journal,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/cj/
+WWW,The Web Conference,B,交叉/综合/新兴,https://dblp.org/db/journals/www/index.html
+FCS,Frontiers of Computer Science,B,交叉/综合/新兴,http://dblp.uni-trier.de/db/journals/fcsc/
+BCRA,Blockchain: Research and Applications,B,交叉/综合/新兴,https://dblp.uni-trier.de/search?q=BCRA
