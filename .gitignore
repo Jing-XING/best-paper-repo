@@ -23,11 +23,12 @@ tmp/
 *.crdownload
 
 # Raw/source snapshots and local cloned repositories.
-best_papers_*/manual_sources/
-best_papers_*/sources/
-best_papers_*/imports/
-best_papers_*/code_repos/
-venues/source_files/
+collections/*/manual_sources/
+collections/*/sources/
+collections/*/imports/
+collections/*/failed_partial/
+collections/*/code_repos/
+metadata/venues/source_files/
 
 # Logs generated during local runs
 *.log
