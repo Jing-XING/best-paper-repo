@@ -1,16 +1,16 @@
-# CCF A/B 最佳论文观测库
+# CCF A/B 最佳论文
 
 [English version](README.en.md) | [可视化首页](site/index.html) | [2024](collections/2024/) | [2025](collections/2025/) | [2026](collections/2026/) | [会议元数据](metadata/venues/) | [维护工具](tools/collection/)
 
-这是一个面向 **研究选题、论文精读、方向扫描和资料归档** 的 CCF A/B 会议获奖论文资料库，当前覆盖 2024-2026 年。它关注的不只是“论文题名列表”，而是围绕一篇获奖论文真正可用的上下文来整理：奖项是否已经公布，题名和作者是否核验，PDF 是否可读，代码或项目页是否存在，会议覆盖是否充分，以及哪些论文更适合优先进入阅读队列。
+这是一个 CCF A/B 会议最佳论文和相关获奖论文资料库，当前覆盖 2024-2026 年。仓库主要整理题名、作者、奖项类型、PDF、代码/项目链接、核验状态和会议覆盖情况，方便后续做选题、阅读和资料补全。
 
-这个仓库适合几类场景：
+适合的使用场景：
 
-- **快速判断近年热点方向**：按 CCF A/B 会议、年份和奖项类型浏览获奖论文，形成对系统、AI、数据库、网络、安全、HCI、理论等方向的横向感知。
-- **做选题和开题前的材料池**：从严格最佳/杰出论文中抽取高价值题目，结合代码、PDF 和会议信息判断可复现性与延展空间。
-- **搭建阅读清单**：用 `reading_priority` 和严格统计口径，把“官方获奖很多”与“最值得先读”分开。
+- **查近年获奖论文**：按 CCF A/B 会议、年份和奖项类型浏览论文，了解系统、AI、数据库、网络、安全、HCI、理论等方向的获奖情况。
+- **做选题和开题前的材料池**：从 Best Paper、Best Student Paper、Outstanding Paper 等论文开始，结合 PDF、代码和会议信息判断是否继续阅读。
+- **搭建阅读清单**：用 `reading_priority` 和严格统计口径，把“官方获奖论文”与“优先阅读论文”分开。
 - **核对 PDF 与代码资源**：集中查看哪些论文已有本地 PDF、哪些只找到公开链接、哪些还缺代码或 Artifact。
-- **维护可审计的数据集**：每一行保留核验状态、证据来源、PDF 状态和代码状态，方便后续继续补齐，而不是依赖一次性搜索结果。
+- **继续补全资料**：每一行保留核验状态、证据来源、PDF 状态和代码状态，方便后续继续补齐。
 
 ## 当前概览
 
@@ -37,13 +37,13 @@
 
 ## 数据口径
 
-本仓库把“官方获奖论文集合”和“优先精读信号”分开处理。这样既能保留会议官方奖项的完整性，也能避免阅读清单被 Honorable Mention、Artifact、Community Award 等扩展奖项稀释。
+本仓库把“官方获奖论文集合”和“重点阅读口径”分开处理。这样既能保留会议官方奖项的完整性，也能避免阅读清单被 Honorable Mention、Artifact、Community Award 等扩展奖项稀释。
 
 | 范围 | 规则 |
 |---|---|
 | CCF-A | 宽口径官方奖项：Best Paper、Best Student Paper、Outstanding、Distinguished、Honorable Mention、Artifact 及等价官方奖项都可以收集。 |
 | CCF-B | 更窄的阅读口径：优先 Best Paper、Best Student Paper、Outstanding Paper。Honorable/Artifact/Distinguished 不批量纳入，除非确实有选题价值。 |
-| 严格统计 | 排除 honorable mention、artifact-only、community-style awards；保留 Best Paper、Best Student Paper、Outstanding Paper、Marr Prize 等强阅读信号。 |
+| 严格统计 | 排除 honorable mention、artifact-only、community-style awards；保留 Best Paper、Best Student Paper、Outstanding Paper、Marr Prize 等主要奖项。 |
 | 证据标准 | 搜索摘要不算证据。优先使用会议官方奖项页、会议日程、论文集、出版商页面、OpenReview、ACL Anthology、USENIX、ACM、IEEE、作者或机构一手页面。 |
 | 代码状态 | 只把明确关联到论文的 GitHub、项目页、Artifact 或上游实现入口计入代码/项目链接；泛泛的搜索结果不计入。 |
 
@@ -53,7 +53,7 @@
 .
 |-- collections/
 |   |-- 2024/              # 2024 年获奖论文、PDF、阅读优先级、缺口清单
-|   |-- 2025/              # 当前最大的年度集合，包含 PDF/代码状态与统计
+|   |-- 2025/              # 2025 年获奖论文、PDF/代码状态与统计
 |   `-- 2026/              # 早期已确认奖项和后续追踪框架
 |-- metadata/
 |   |-- venues/            # CCF A/B 会议、期刊与投稿目标元数据

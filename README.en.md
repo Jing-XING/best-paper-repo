@@ -1,16 +1,16 @@
-# CCF A/B Best Paper Observatory
+# CCF A/B Best Papers
 
 [中文简介](README.md) | [Visual index](site/index.en.html) | [2024](collections/2024/) | [2025](collections/2025/) | [2026](collections/2026/) | [Venues](metadata/venues/) | [Maintenance tools](tools/collection/)
 
-This repository is a curated corpus of CCF A/B conference award papers for **research topic discovery, close reading, field scanning, and long-term archiving**. It currently covers 2024-2026. The goal is not to keep a flat list of titles, but to preserve the context that makes an award paper useful: whether the award has been announced, whether the title and authors have been verified, whether a readable PDF is available, whether code or a project page exists, how broad the venue coverage is, and which papers should enter a priority reading queue.
+This repository collects CCF A/B conference best papers and related award papers from 2024-2026. It keeps titles, authors, award types, PDFs, code/project links, verification status, and venue coverage in one place for topic selection, reading, and follow-up completion work.
 
-Typical use cases:
+Typical uses:
 
-- **Scan recent research directions**: browse award papers by CCF A/B venue, year, and award type to understand movement across systems, AI, databases, networking, security, HCI, theory, and related areas.
-- **Build a topic-discovery pool**: start from strict best/outstanding papers, then use PDF, code, and venue metadata to judge reproducibility and follow-up potential.
-- **Create a reading plan**: use the `reading_priority` files and strict-award counts to separate “officially awarded” from “worth reading first”.
+- **Find recent award papers**: browse papers by CCF A/B venue, year, and award type across systems, AI, databases, networking, security, HCI, theory, and related areas.
+- **Prepare topic-selection material**: start from Best Paper, Best Student Paper, Outstanding Paper, and similar awards, then use PDF, code, and venue metadata to decide what to read next.
+- **Create a reading list**: use the `reading_priority` files and strict-award counts to separate “officially awarded” from “read first”.
 - **Check PDF and code availability**: see which papers have local PDFs, which only have public links, and which still lack code or artifact evidence.
-- **Maintain an auditable dataset**: each row keeps verification status, evidence source, PDF status, and code status so the collection can be incrementally improved instead of relying on one-off search results.
+- **Continue completion work**: each row keeps verification status, evidence source, PDF status, and code status so missing material can be filled in later.
 
 ## Snapshot
 
@@ -37,7 +37,7 @@ Typical use cases:
 
 ## Data Scope
 
-The repository separates broad official awards from strict reading signals. This preserves official award coverage while preventing the reading queue from being diluted by Honorable Mention, Artifact, Community Award, and similar auxiliary award categories.
+The repository separates broad official awards from a narrower reading scope. This preserves official award coverage while preventing the reading queue from being diluted by Honorable Mention, Artifact, Community Award, and similar auxiliary award categories.
 
 | Scope | Rule |
 |---|---|
@@ -53,7 +53,7 @@ The repository separates broad official awards from strict reading signals. This
 .
 |-- collections/
 |   |-- 2024/              # confirmed 2024 awards, PDFs, reading priority, gaps
-|   |-- 2025/              # largest working collection, PDF/code status, metrics
+|   |-- 2025/              # 2025 award papers, PDF/code status, metrics
 |   `-- 2026/              # early confirmed awards plus tracking skeleton
 |-- metadata/
 |   |-- venues/            # CCF A/B venue lists and journal/conference metadata
