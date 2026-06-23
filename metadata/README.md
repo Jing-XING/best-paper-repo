@@ -1,9 +1,21 @@
-# Metadata
+# 元数据
 
-Supporting metadata for conference and journal targeting.
+| 目录 | 内容 |
+|---|---|
+| `venues/` | CCF 会议、期刊、接受率、中文核心、CSCD、中科院分区等表格 |
+| `reference/` | 选题和标题评审参考材料 |
 
-- `venues/`: CCF A/B venue lists, journal targets, acceptance-rate support files, and venue master tables.
-- `reference/`: reference notes used when prioritizing titles and reading directions.
+## 主要数量
 
-Raw source PDFs/XLSX files are kept out of git under `metadata/venues/source_files/` and packaged separately for cloud storage.
-
+| 类型 | 数量 |
+|---|---:|
+| CCF A/B 国际会议 | 190 |
+| CCF A/B 国际期刊 | 150 |
+| CCF 会议接受率已匹配 | 91 |
+| CCF 会议待补接受率 | 99 |
+| CCF 中文高质量期刊 | 68 |
+| 北大中文核心相关条目 | 40 |
+| CSCD 全量来源期刊 | 1464 |
+| CSCD 计算相关条目 | 133 |
+| 中科院 1/2 区计算相关英文期刊 | 340 |
+| 合并后的期刊投稿目标 | 189 |

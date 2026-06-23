@@ -269,7 +269,7 @@
           <article class="year">
             <div>
               <h3>2024</h3>
-              <p>本地 PDF 覆盖较高，已完成一轮人工 PDF/代码检索。</p>
+              <p>128 条论文，覆盖 59 个会议。</p>
               <div class="metrics">
                 <div class="metric"><b>128</b><span>条目</span></div>
                 <div class="metric"><b>113</b><span>本地 PDF</span></div>
@@ -283,7 +283,7 @@
           <article class="year">
             <div>
               <h3>2025</h3>
-              <p>当前条目最多的年度集合；主要缺口仍是 PDF 补全。</p>
+              <p>526 条论文，覆盖 136 个会议。</p>
               <div class="metrics">
                 <div class="metric"><b>526</b><span>条目</span></div>
                 <div class="metric"><b>77</b><span>本地 PDF</span></div>
@@ -297,7 +297,7 @@
           <article class="year">
             <div>
               <h3>2026</h3>
-              <p>仅包含早期已确认奖项；很多会议尚未进入稳定获奖公布窗口。</p>
+              <p>24 条论文，覆盖 5 个会议。</p>
               <div class="metrics">
                 <div class="metric"><b>24</b><span>条目</span></div>
                 <div class="metric"><b>21</b><span>本地 PDF</span></div>
@@ -312,8 +312,8 @@
 
       <section class="map">
         <div>
-          <h2>清晰目录结构</h2>
-          <p class="lede">目录按使用意图组织：年度论文集合、会议元数据、维护工具和规划笔记。原始源文件不进入 git，另行打包存入云盘。</p>
+          <h2>目录</h2>
+          <p class="lede">论文表在 collections，会议和期刊表在 metadata，统计脚本在 tools。</p>
         </div>
         <pre class="tree">.
 |-- collections/
@@ -331,11 +331,11 @@
       </section>
 
       <section>
-        <h2>说明</h2>
+        <h2>常用入口</h2>
         <div class="notes">
-          <div class="note"><b>逐项记录</b><span>每一行记录奖项状态、核验状态、PDF 状态和代码/Artifact 状态。</span></div>
-          <div class="note"><b>阅读口径</b><span>严格统计与宽口径官方获奖论文分开记录。</span></div>
-          <div class="note"><b>可复算</b><span>统计由一个小型 CSV 脚本生成，原始源文件单独打包，不混入公开仓库。</span></div>
+          <div class="note"><b>主表</b><span>collections/&lt;year&gt;/ccf_ab_&lt;year&gt;_best_papers_master.csv</span></div>
+          <div class="note"><b>PDF</b><span>collections/&lt;year&gt;/pdfs/</span></div>
+          <div class="note"><b>会议元数据</b><span>metadata/venues/</span></div>
         </div>
       </section>
     </main>

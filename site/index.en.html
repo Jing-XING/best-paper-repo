@@ -269,7 +269,7 @@
           <article class="year">
             <div>
               <h3>2024</h3>
-              <p>High local-PDF coverage and completed manual PDF/code lookup pass.</p>
+              <p>128 paper rows across 59 venues.</p>
               <div class="metrics">
                 <div class="metric"><b>128</b><span>entries</span></div>
                 <div class="metric"><b>113</b><span>local PDFs</span></div>
@@ -283,7 +283,7 @@
           <article class="year">
             <div>
               <h3>2025</h3>
-              <p>The year with the most rows so far; PDF completion remains the main gap.</p>
+              <p>526 paper rows across 136 venues.</p>
               <div class="metrics">
                 <div class="metric"><b>526</b><span>entries</span></div>
                 <div class="metric"><b>77</b><span>local PDFs</span></div>
@@ -297,7 +297,7 @@
           <article class="year">
             <div>
               <h3>2026</h3>
-              <p>Early confirmed awards only. Many conferences are not yet in a stable awards window.</p>
+              <p>24 paper rows across 5 venues.</p>
               <div class="metrics">
                 <div class="metric"><b>24</b><span>entries</span></div>
                 <div class="metric"><b>21</b><span>local PDFs</span></div>
@@ -312,8 +312,8 @@
 
       <section class="map">
         <div>
-          <h2>Clean Structure</h2>
-          <p class="lede">Data is grouped by reader intent: yearly paper collections, venue metadata, tools, and planning notes. Raw source snapshots stay out of git and belong in cloud storage.</p>
+          <h2>Folders</h2>
+          <p class="lede">Paper tables live in collections, venue and journal tables in metadata, and count scripts in tools.</p>
         </div>
         <pre class="tree">.
 |-- collections/
@@ -331,11 +331,11 @@
       </section>
 
       <section>
-        <h2>Notes</h2>
+        <h2>Common Entries</h2>
         <div class="notes">
-          <div class="note"><b>Audit-first collection</b><span>Each row keeps award status, verification status, PDF status, and code/artifact status separate.</span></div>
-          <div class="note"><b>Reading scope</b><span>Strict-count rows are recorded separately from broader official awards.</span></div>
-          <div class="note"><b>Recomputable</b><span>The summarizer is a small CSV script, and raw source snapshots are packaged separately rather than mixed into the public repository.</span></div>
+          <div class="note"><b>Master table</b><span>collections/&lt;year&gt;/ccf_ab_&lt;year&gt;_best_papers_master.csv</span></div>
+          <div class="note"><b>PDFs</b><span>collections/&lt;year&gt;/pdfs/</span></div>
+          <div class="note"><b>Venue metadata</b><span>metadata/venues/</span></div>
         </div>
       </section>
     </main>

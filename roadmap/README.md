@@ -1,9 +1,8 @@
 # Roadmap
 
-Planning notes that connect the best-paper collection to reading, topic selection, and submission targeting.
+| 文件 | 内容 |
+|---|---|
+| `plans/conference_submission_plan_2026.md` | 2026 会议投稿计划 |
+| `plans/journal_submission_plan_2026.md` | 2026 期刊投稿计划 |
 
-- `plans/conference_submission_plan_2026.md`
-- `plans/journal_submission_plan_2026.md`
-
-These files are secondary context. The canonical paper data lives in `collections/`.
-
+论文数据以 `collections/` 为准；这里主要放阅读、选题和投稿规划笔记。

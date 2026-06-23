@@ -1,10 +1,16 @@
-# Tools
+# 工具
 
-Small scripts and audit notes used to keep the collection reproducible.
+| 文件 | 用途 |
+|---|---|
+| `collection/summarize_best_papers.py` | 统计论文条目、严格统计、本地 PDF、代码链接、CCF 分布和覆盖会议数 |
+| `collection/pdf_code_collection_status.md` | PDF / 代码补全状态记录 |
+| `collection/manual_lookup_batches/` | 批次表 |
+| `collection/manual_lookup_batches_round2/` | 第二轮批次表 |
 
-- `collection/summarize_best_papers.py`: prints row counts, strict award counts, PDF/code availability, CCF distribution, and covered venues for a master CSV.
-- `collection/pdf_code_collection_status.md`: current PDF/code collection status notes.
-- `collection/manual_lookup_batches*`: batch inputs and work products from manual lookup passes.
+## 统计命令
 
-The tools deliberately stay simple: CSV in, text summary out. They do not scrape the web or rewrite source data automatically.
-
+```bash
+python3 tools/collection/summarize_best_papers.py collections/2024/ccf_ab_2024_best_papers_master.csv
+python3 tools/collection/summarize_best_papers.py collections/2025/ccf_ab_2025_best_papers_master.csv
+python3 tools/collection/summarize_best_papers.py collections/2026/ccf_ab_2026_best_papers_master.csv
+```
